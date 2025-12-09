@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!--
+Name: Taylor Coffey
+Date: 12/03/2025
+File Name: portfolio.html
+-->
+<html lang="en">
+
+<head>
+    <title>Portfolio</title>
+    <meta charset="utf-8">
+    <link id="styles" rel="stylesheet" type="text/css" href="CSS/styles.css">
+    <script>
+    function swapStyleSheet(sheet){
+        document.getElementById('styles').setAttribute('href', sheet);
+    }
+    </script>
+</head>
+
+<div id="style">
+<button onclick="swapStyleSheet('CSS/styles.css')">Dark Mode</button>
+<button onclick="swapStyleSheet('CSS/light.css')">Light Mode</button>
+</div>
+
+<body>
+<div class="header-container">
+    <img src="images/bluewireframebg.jpeg" alt="Blue wireframe" class="header-image">
+    <div class="header-text">
+        <h1>Portfolio</h1>
+        <h3>Check out some of my other projects here</h3>
+    </div>
+</div>
+
+<nav>
+    <p><a href="index.html">Home</a> &nbsp; &#9672; &nbsp;
+    <a href="about.html">About Me</a> &nbsp; &#9672; &nbsp;
+    <a href="contact.html">Contact</a> &nbsp; &#9672; &nbsp;
+    <a href="resume.html">My Resume</a> &nbsp; &#9672; &nbsp;
+    <a href="portfolio.html">My Projects</a> &nbsp; &#9672; &nbsp;
+    </p>
+</nav>
+
+<main>
+<h4>This is a database project I did for my Microsoft Access Course:</h4>
+<video controls poster="images/LibraryDBThumbnail.png">
+    <source src="media/HomeLibraryDB.mp4" type="video/mp4">
+    <p>I'm sorry, your browser doesn't seem to support mp4 file format, switch browsers and try again</p>
+</video>
+<h4><a href="https://youtube.com/@teighlor3?si=fI02GK0Gls0n1iZP">This is where I'll be posting other videos eventually</a></h4>
+</main>
+
+<footer>
+    <p><a href="mailto:clay.coffey01@gmail.com">clay.coffey01@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

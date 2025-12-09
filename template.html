@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+Name: Taylor Coffey
+Date: 12/03/2025
+File Name: template.html
+-->
+<html lang="en">
+
+<head>
+    <title></title>
+    <meta charset="utf-8">
+    <link id="styles" rel="stylesheet" type="text/css" href="CSS/styles.css">
+    <script>
+    function swapStyleSheet(sheet){
+        document.getElementById('styles').setAttribute('href', sheet);
+    }
+    </script>
+</head>
+
+<div id="style">
+<button onclick="swapStyleSheet('CSS/styles.css')">Dark Mode</button>
+<button onclick="swapStyleSheet('CSS/light.css')">Light Mode</button>
+</div>
+
+<body>
+<nav>
+    <p><a href="index.html">Home</a> &nbsp; &#9672; &nbsp;
+    <a href="about.html">About Me</a> &nbsp; &#9672; &nbsp;
+    <a href="contact.html">Contact</a> &nbsp; &#9672; &nbsp;
+    <a href="resume.html">My Resume</a> &nbsp; &#9672; &nbsp;
+    <a href="portfolio.html">My Projects</a> &nbsp; &#9672; &nbsp;
+    </p>
+</nav>
+
+<footer>
+    <p><a href="mailto:clay.coffey01@gmail.com">clay.coffey01@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

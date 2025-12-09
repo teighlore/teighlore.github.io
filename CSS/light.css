@@ -1,0 +1,90 @@
+/*
+Name: Taylor Coffey
+Date: 12/08/2025
+File Name: light.css
+*/
+
+/*CSS Reset*/
+body, header, nav, img, footer, h1, h3{
+margin:0;
+padding:0;
+border:0;
+}
+
+/*Style rules for body*/
+body{
+    background-color:#ffffff;
+}
+
+/*Style rules for header*/
+.header-container{
+    position: relative;
+    text-align: center;
+    color: #ffffff;
+}
+
+.header-img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.header-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/*Style rules for navigation area*/
+nav{
+    text-align: center;
+    background-color:#ffffff;
+    overflow: hidden;
+}
+
+/*Style rules for main content*/
+main{
+    padding:2%;
+    font-family:Verdana, Arial, sans-serif;
+}
+
+main p{
+    font-size:1.25em;
+}
+
+main h3{
+    padding-top:2%;
+}
+
+main table, td, tr, th{
+    background-color: #ffffff;
+    border: 2px solid #000;
+    text-align: center;
+    padding: 10px;
+}
+
+/*Style rule for video*/
+video{
+    max-width: 100%;
+    display: block;
+}
+
+/*Style rules for images*/
+.image-container{
+text-align: center;
+}
+
+/*Style rules for footer content*/
+footer{
+    text-align:center;
+    font-size:0.85em;
+    background-color:#ffffff;
+    color:#000000;
+    padding: 1% 0;
+}
+
+footer a{
+    color:#ffffff;
+    text-decoration:none;
+}

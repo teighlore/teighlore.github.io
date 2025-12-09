@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!--
+Name: Taylor Coffey
+Date: 12/03/2025
+File Name: about.html
+-->
+<html lang="en">
+
+<head>
+    <title></title>
+    <meta charset="utf-8">
+    <link id="styles" rel="stylesheet" type="text/css" href="CSS/styles.css">
+    <script>
+    function swapStyleSheet(sheet){
+        document.getElementById('styles').setAttribute('href', sheet);
+    }
+    </script>
+</head>
+
+<div id="style">
+<button onclick="swapStyleSheet('CSS/styles.css')">Dark Mode</button>
+<button onclick="swapStyleSheet('CSS/light.css')">Light Mode</button>
+</div>
+
+<body>
+<div class="header-container">
+    <img src="images/bluewireframebg.jpeg" alt="Blue wireframe" class="header-image">
+    <div class="header-text">
+        <h1>About Me!</h1>
+        <h3>Learn more about the creator of this site</h3>
+    </div>
+</div>
+
+<nav>
+    <p><a href="index.html">Home</a> &nbsp; &#9672; &nbsp;
+    <a href="about.html">About Me</a> &nbsp; &#9672; &nbsp;
+    <a href="contact.html">Contact</a> &nbsp; &#9672; &nbsp;
+    <a href="resume.html">My Resume</a> &nbsp; &#9672; &nbsp;
+    <a href="portfolio.html">My Projects</a> &nbsp; &#9672; &nbsp;
+    </p>
+</nav>
+
+<main>
+    <h3>5 fun things about me!</h3>
+    <ol>
+        <li>I went to a specialized high school academy for video game design</li>
+        <li>While I work in the tech field I try to keep my personal life very low tech (ex: no social media, low screen time, and working on getting a dumb phone)</li>
+        <li>I built my own house</li>
+        <li>I met my wife in 3rd grade</li>
+        <li>At the time of writing this I have read 21 books this year (December 2025)</li>
+    </ol>
+</main>
+
+<div class="image-container">
+    <img src="images/ThanksgivingPortrait2025.jpg" alt="My family of 3" class="image" width="500" height="700">
+    <div class="image-text">
+        <p>This is a picture of my family taken at Thanksgiving dinner this year (Nov 2025)</p>
+    </div>
+</div>
+
+<footer>
+    <p><a href="mailto:clay.coffey01@gmail.com">clay.coffey01@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
